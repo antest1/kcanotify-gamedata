@@ -4741,18 +4741,63 @@
         "rewards": "¶First choice: Either two SOC Seagulls OR two Ro.43 Reconnaissance Seaplanes OR two Laté 298BS ¶Second choice: Either two S9 Ospreys OR two Swordfish (Seaplane Model) OR a Medal",
         "resources": [[200, 200, 200, 200], [0, 0, 0, 0]]
     },
+    "866": {
+        "code": "L2611B1",
+        "name": "[Saury] CarDiv 2, Heading Out!",
+        "desc": "Have 8 Saury in your inventory.",
+        "rewards": "¶First choice: Either 5 Hangar Expansions OR two Remodel Blueprints OR a Prototype Flight Deck Catapult ¶Second choice: Either a Furniture: Type 25 Big Catch Banner OR a Furniture: Type 26 Big Catch Banner",
+        "resources": [[0, 0, 2550, 2550], [0, 0, 0, 0]]
+    },
+    "867": {
+        "code": "L2611B2",
+        "name": "[Saury] With a Haul This Size, Tamon-Maru Is Sure to Scold Me!",
+        "desc": "Have 16 Saury in your inventory.",
+        "rewards": "¶First choice: Either 4 Development Materials OR two 25mm Single Autocannon Mounts OR an Arsenal Resource ¶Second choice: Either 4 Buckets OR two Screws OR +2 Equipment Slots",
+        "resources": [[100, 200, 100, 200], [0, 0, 0, 0]]
+    },
+    "868": {
+        "code": "L2611B3",
+        "name": "[Saury] No Matter How Tough the Odds, I’ll Make Sure We Bring In a Massive Catch!",
+        "desc": "Have 27 Saury in your inventory.",
+        "rewards": "¶First choice: Either 4 Development Materials OR a Type 3 Active Sonar OR a Searchlight ¶Second choice: Either a Skilled Lookouts OR an Equipment Slots OR a Medal",
+        "resources": [[0, 280, 280, 280], [0, 0, 0, 0]]
+    },
     "381": {
         "code": "L2611C1",
         "name": "Weekly [Time-limited] Akizuki-class Exercise Mission 2026",
         "desc": "Secure 3 A-Rank+ victories in Exercises within the same day using any 3 of Akizuki-class, Akigumo, Akishimo and Akitsushima, and up to 3 additional ships.",
-        "rewards": "¶First choice: Either 4 Development Materials OR two 25mm Single Autocannon Mounts OR an Arsenal Resource ¶Second choice: Either 4 Buckets OR two Screws OR +2 Equipment Slots",
-        "resources": [[100, 200, 100, 200], [0, 0, 0, 0]]
+        "rewards": "¶First choice: Either a Reinforcement Expansion OR a DE Shounan OR three Combat Rations ¶Second choice: Either two Mamiyas OR an AR Akashi OR 4 Arsenal Resources",
+        "resources": [[880, 0, 880, 0], [0, 0, 0, 0]]
     },
     "386": {
         "code": "L2611C2",
         "name": "Weekly [Time-limited] Saury Festival Preparation Excercises!",
-        "desc": "Secure 3 S-Rank victories in Exercises within the same day using any 4 of Akebono, Amagiri, Murasame, Ooshio, Kumano Maru, Yamashio Maru, Kaiboukan No.4, Ranger and Heywood L. Edwards, one as flagship, and up to 2 additional ships.",
-        "rewards": "¶First choice: Either 4 Development Materials OR a Type 3 Active Sonar OR a Searchlight ¶Second choice: Either a Skilled Lookouts OR an Equipment Slots OR a Medal",
-        "resources": [[0, 280, 280, 280], [0, 0, 0, 0]]
+        "desc": "Secure 3 S-Rank victories in Exercises within the same day using any 4 of Shimane Maru, Kumano Maru, Yamashio Maru, Béarn, Sagiri, Amagiri, Murasame, Yuudachi Kai Ni, Shikinami, Ooshio and Akebono, one as flagship, and up to 2 additional ships.",
+        "memo": "※Optional ships Kaiboukan No.4, Ranger and Heywood L. Edwards were changed to Shimane Maru, Béarn, Sagiri, Yuudachi Kai Ni and Shikinami.",
+        "rewards": "¶First choice: Either an Action Report OR a DD Vautour OR 4 Latest Overseas Warship Technologys ¶Second choice: Either two Skilled Lookouts ★5 OR 4 New Model Aerial Armament Materials OR a Remodel Blueprint",
+        "resources": [[0, 1440, 0, 1440], [0, 0, 0, 0]]
+    },
+    "369": {
+        "code": "L2611C3",
+        "name": "Weekly [Saury] Salt-grilled Saury Exercises!",
+        "desc": "Secure 4 A-Rank+ victories in Exercises within the same day using any 4 of Oboro, Akebono, Sazanami, Ushio, Yuudachi Kai Ni, Shigure Kai Ni+, Akizuki, Hatsuzuki, Shikinami, Isokaze, Shouhou, Ootomari, Heian Maru, Béarn, Vautour and Mogador, and up to 2 additional ships.",
+        "rewards": "¶First choice: Either 8 Flamethrowers OR 6 Buckets OR a Mamiya ¶Second choice: Either a Medal OR two Combat Rations OR a Hangar Expansion",
+        "resources": [[680, 680, 0, 680], [0, 0, 0, 0]]
+    },
+    "1110": {
+        "code": "L2611F1",
+        "name": "[Saury] Prepare a Delicious Meal Using Fresh Saury!",
+        "desc": "Have 8 Saury, 8 Flamethrowers and 32 Development Materials. Set Nankai or married Naganami as secretary with a \\u26054+ Combat Ration in her first slot. Scrap 4 Skilled Lookouts.",
+        "memo": "※Consumes the items and resources.",
+        "rewards": "¶First choice: Either a Combat Ration (Special Onigiri) ★3 OR 30 Flamethrowers ¶Second choice: Either three New Model Armament Materials OR 48 Flamethrowers OR a Skilled Lookouts ★9",
+        "resources": [[0, 0, 400, 400], [0, 0, 0, 0]]
+    },
+    "1144": {
+        "code": "L2611F2",
+        "name": "[Saury] Special Extra Mission, Exclusive to Shinden Interceptor Owners!",
+        "desc": "Have a ★8+ Prototype Shinden (Land-based Fighter), 20 Saury, 2 Shiden Kai 2, 2 New Model Aviation Armament Materials, 60 Development Materials and 2 Arsenal Resources. Set Hiryuu Kai Ni+ as secretary. Scrap 4 Type 0 Fighter Model 52.",
+        "memo": "※Consumes the items and resources.",
+        "rewards": "a Shinden Kai 2 (Carrier-based Fighter Model Kai 2) and either 8800 Bauxites OR a Ne Type Engine OR 88 Flamethrowers",
+        "resources": [[0, 0, 0, 1000], [0, 0, 0, 0]]
     }
 }
