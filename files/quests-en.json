@@ -2198,6 +2198,13 @@
         "rewards": "¶First choice: Either three Arsenal Resources OR 28 Development Materials OR three Type 3 Active Sonars ¶Second choice: Either three New Model Armament Materials OR a 12.7cm Twin Gun Mount Model B Kai 2 ★max OR three Medals",
         "resources": [[2026, 1941, 0, 0], [0, 0, 0, 0]]
     },
+    "1054": {
+        "code": "B219",
+        "name": "Remodeled Destroyer Tokitsukaze Kai Ni, Deploy to the Frontlines!",
+        "desc": "Sortie Tokitsukaze Kai Ni as flagship, Amatsukaze Kai Ni or Yukikaze Kai Ni as second ship and up to 4 additional ships to [W1-4], [W2-5], [W5-3], [W5-4] and [W7-4]. S-Rank each boss node.",
+        "rewards": "¶First choice: Either 13 Screws OR three Medals OR two Type 13 Air Radar ★7 ¶Second choice: Either two 12.7cm Twin Gun Mount Model C Kai 2 ★3 OR 88 Flamethrowers OR a 12.7cm Twin Gun Mount Model C Kai 3",
+        "resources": [[1943, 0, 2026, 0], [0, 0, 0, 0]]
+    },
     "201": {
         "code": "Bd1",
         "name": "Daily Victory",
@@ -4303,132 +4310,140 @@
         "rewards": "two 61cm Quintuple (Oxygen) Torpedo Mount ★maxes and either +6 Equipment Slots OR a 61cm Quadruple (Oxygen) Torpedo Mount Late Model ★4 OR 28 Flamethrowers",
         "resources": [[0, 0, 0, 0], [0, 0, 0, 0]]
     },
+    "1173": {
+        "code": "F145",
+        "name": "Strengthening Night Battle Assault Equipment II",
+        "desc": "Have 88 Development Materials, 4 New Model Armament Materials and 4 Arsenal Resource. Set Fubuki Kai San Go (Type 6) as secretary with a \\u2605max 61cm Quadruple (Oxygen) Torpedo Mount Late Model in her first slot. Scrap 8 61cm Quadruple Torpedo Mounts and 8 61cm Quadruple (Oxygen) Torpedo Mounts.",
+        "memo": "※Consumes the items and resources.",
+        "rewards": "¶First choice: Either 5500 Ammos OR 2027 Bauxites OR an Equipment Slots ¶Second choice: Either +4 Equipment Slots OR a FuMO25 Radar OR 70 Flamethrowers",
+        "resources": [[0, 0, 0, 0], [0, 0, 0, 0]]
+    },
     "605": {
         "code": "Fd1",
         "name": "Daily Development 1",
         "desc": "Attempt to construct a piece of equipment. Failures count toward this.",
         "memo": "※Orders to Develop New Equipment",
-        "rewards": "a Development Material and a Flamethrower",
-        "resources": [[40, 40, 40, 40], [0, 1, 1, 0]]
+        "rewards": "a 61cm Quadruple (Oxygen) Torpedo Mount Model 5 Kai 3",
+        "resources": [[0, 0, 0, 0], [0, 0, 0, 0]]
     },
     "606": {
         "code": "Fd2",
         "name": "Daily Construction 1",
         "desc": "Construct a ship.",
         "memo": "※Orders to Construct a New Ship",
-        "rewards": "a Development Material and a Bucket",
-        "resources": [[50, 50, 50, 50], [1, 0, 1, 0]]
+        "rewards": "a Development Material and a Flamethrower",
+        "resources": [[40, 40, 40, 40], [0, 1, 1, 0]]
     },
     "607": {
         "code": "Fd3",
         "name": "Daily Development 2",
         "desc": "Attempt to construct 3 pieces of equipment. Failures count toward this.",
         "memo": "※Concentrated Enhanced Equipment Development",
-        "rewards": "2 Development Materials",
-        "resources": [[100, 100, 100, 100], [0, 0, 2, 0]]
+        "rewards": "a Development Material and a Bucket",
+        "resources": [[50, 50, 50, 50], [1, 0, 1, 0]]
     },
     "608": {
         "code": "Fd4",
         "name": "Daily Construction 2",
         "desc": "Construct 3 ships.",
         "memo": "※Enhance the Fleet by Constructing Ship Girls!",
-        "rewards": "2 Development Materials and a Flamethrower",
-        "resources": [[200, 200, 300, 100], [0, 1, 2, 0]]
+        "rewards": "2 Development Materials",
+        "resources": [[100, 100, 100, 100], [0, 0, 2, 0]]
     },
     "609": {
         "code": "Fd5",
         "name": "Daily Dismantlement",
         "desc": "Scrap 2 ships.",
         "memo": "※In Correspondence With the Disarmament Treaty!",
-        "rewards": "a Bucket",
-        "resources": [[0, 0, 0, 50], [1, 0, 0, 0]]
+        "rewards": "2 Development Materials and a Flamethrower",
+        "resources": [[200, 200, 300, 100], [0, 1, 2, 0]]
     },
     "619": {
         "code": "Fd6",
         "name": "Daily Upgrade",
         "desc": "Upgrade a piece of equipment using Akashi's Improvement Arsenal.",
         "memo": "※Intensive Improvement of Equipment ",
-        "rewards": "a Screw",
-        "resources": [[0, 50, 0, 0], [0, 0, 0, 1]]
+        "rewards": "a Bucket",
+        "resources": [[0, 0, 0, 50], [1, 0, 0, 0]]
     },
     "673": {
         "code": "Fd7",
         "name": "Daily Gun Dismantlement",
         "desc": "Scrap 4 small caliber main guns.",
         "memo": "※Consolidation of Equipment Development Capabilities",
-        "rewards": "a Development Material",
-        "resources": [[0, 0, 100, 0], [0, 0, 1, 0]]
+        "rewards": "a Screw",
+        "resources": [[0, 50, 0, 0], [0, 0, 0, 1]]
     },
     "674": {
         "code": "Fd8",
         "name": "Daily AA Gun Dismantlement",
         "desc": "Have 300 steel. Scrap 3 anti-air machine guns.",
         "memo": "※Arsenal Environmental Consolidation",
-        "rewards": "a Development Material and a Bucket",
-        "resources": [[0, 100, 0, 0], [1, 0, 1, 0]]
+        "rewards": "a Development Material",
+        "resources": [[0, 0, 100, 0], [0, 0, 1, 0]]
     },
     "1166": {
         "code": "Fd9",
         "name": "Daily Upgrade 2",
         "desc": "Attempt to upgrade a piece of equipment using Akashi's Improvement Arsenal. Failures count toward this.",
         "memo": "※Continued Intensive Improvement of Equipment",
-        "rewards": "a Screw",
-        "resources": [[0, 40, 0, 0], [0, 0, 0, 1]]
+        "rewards": "a Development Material and a Bucket",
+        "resources": [[0, 100, 0, 0], [1, 0, 1, 0]]
     },
     "613": {
         "code": "Fw1",
         "name": "Weekly Dismantlement",
         "desc": "Scrap 24 pieces of equipment. Scrap them one at a time.",
         "memo": "※Recycling of Assets ",
-        "rewards": "a Drum Canister",
-        "resources": [[0, 0, 100, 0], [0, 0, 0, 0]]
+        "rewards": "a Screw",
+        "resources": [[0, 40, 0, 0], [0, 0, 0, 1]]
     },
     "638": {
         "code": "Fw2",
         "name": "Weekly Scrap AA Guns",
         "desc": "Scrap 6 anti-air guns. High-angle guns do not count.",
         "memo": "※Anti-Air Machine Gun Mass Production ",
-        "rewards": "2 Development Materials and a Screw",
-        "resources": [[0, 100, 0, 200], [0, 0, 2, 1]]
+        "rewards": "a Drum Canister",
+        "resources": [[0, 0, 100, 0], [0, 0, 0, 0]]
     },
     "676": {
         "code": "Fw3",
         "name": "Weekly Gun Dismantlement",
         "desc": "Have 2400 Steel. Scrap 3 medium-calibur main guns, 3 secondary guns and a Drum Canister.",
         "memo": "※Integrated Consolidation of Equipment Development Capabilities ※Consumes the resources.",
-        "rewards": "7 Development Materials and a Bucket",
-        "resources": [[0, 200, 0, 0], [1, 0, 7, 0]]
+        "rewards": "2 Development Materials and a Screw",
+        "resources": [[0, 100, 0, 200], [0, 0, 2, 1]]
     },
     "677": {
         "code": "Fw4",
         "name": "Weekly Dismantlement 2",
         "desc": "Have 3600 Steel. Scrap 4 Large Cal. Main Guns, 2 Recon Seaplanes and 3 Torpedoes.",
         "memo": "※Consolidation of Faculties to Support Ongoing War Efforts ※Consumes the resources.",
-        "rewards": "5 Buckets",
-        "resources": [[0, 500, 0, 150], [5, 0, 0, 0]]
+        "rewards": "7 Development Materials and a Bucket",
+        "resources": [[0, 200, 0, 0], [1, 0, 7, 0]]
     },
     "1167": {
         "code": "Fw5",
         "name": "Weekly Upgrade",
         "desc": "Attempt to upgrade a piece of equipment using Akashi's Improvement Arsenal three times within the same day. Failures count toward this.",
         "memo": "※Concentrated Improvement of Equipment",
-        "rewards": "either two Screws OR 6 Development Materials",
-        "resources": [[0, 0, 30, 0], [0, 0, 0, 0]]
+        "rewards": "5 Buckets",
+        "resources": [[0, 500, 0, 150], [5, 0, 0, 0]]
     },
     "626": {
         "code": "Fm1",
         "name": "Monthly Type 0 Fighter Model 21 (Skilled)",
         "desc": "Have a Skilled Crew Member. Set Houshou as secretary. Equip her with a >> Type 0 Fighter Model 21. Scrap two Type 0 Fighter Model 21s and a Type 96 Fighter.",
         "memo": "※The Newly Formed Elite Fighter Squadron ※Consumes the equipment. Make sure the equipped plane is unlocked! ",
-        "rewards": "a Type 21 Zero Fighter (Skilled)",
-        "resources": [[0, 0, 0, 50], [0, 0, 0, 0]]
+        "rewards": "either two Screws OR 6 Development Materials",
+        "resources": [[0, 0, 30, 0], [0, 0, 0, 0]]
     },
     "628": {
         "code": "Fm2",
         "name": "Monthly Type 0 Fighter Model 52 (Skilled)",
         "desc": "Set a CV as secretary. Equip her with a >> Type 0 Fighter Model 21 (Skilled). Scrap two Type 0 Fighter Model 52s.",
         "memo": "※Model Conversion ※Consumes the equipment. Make sure the equipped plane is unlocked! ",
-        "rewards": "a Type 0 Fighter Model 52 (Skilled)",
+        "rewards": "a Type 21 Zero Fighter (Skilled)",
         "resources": [[0, 0, 0, 50], [0, 0, 0, 0]]
     },
     "645": {
@@ -4436,63 +4451,63 @@
         "name": "Monthly Underway Replenishment",
         "desc": "Have 750 fuel, 750 ammo, two Drum Canisters and one Type 91 AP Shell in your inventory. Scrap one Type 3 Shell.",
         "memo": "※Materials Procurement for Underway Replenishment ※Consumes the equipment and resources. Make sure the equipment is unlocked! ",
-        "rewards": "an Underway Replenishment",
-        "resources": [[0, 0, 0, 0], [0, 0, 0, 0]]
+        "rewards": "a Type 0 Fighter Model 52 (Skilled)",
+        "resources": [[0, 0, 0, 50], [0, 0, 0, 0]]
     },
     "637": {
         "code": "Fq1",
         "name": "Quarterly Skilled Crew Member Training",
         "desc": "Have 2 Medals. Set Houshou as secretary. Equip her with a >> ★max Type 96 Fighter.",
         "memo": "※Consumes 2 Medals and the equipment. Make sure the equipped plane is unlocked! ",
-        "rewards": "4 Screws and a Skilled Crew Member",
-        "resources": [[0, 0, 0, 100], [0, 0, 0, 4]]
+        "rewards": "an Underway Replenishment",
+        "resources": [[0, 0, 0, 0], [0, 0, 0, 0]]
     },
     "643": {
         "code": "Fq2",
         "name": "Quarterly Type 1 Land-based Attack Aircraft",
         "desc": "Have one Type 96 Land-based Attack Aircraft and two Type 97 Torpedo Bombers in your inventory. Scrap two Type 0 Fighter Model 21s.",
         "memo": "※Procurement of the Mainstay Attack Aircraft ※Consumes the equipment. Make sure the equipment is unlocked! ",
-        "rewards": "2 Development Materials and a Type 1 Land-based Attack Aircraft",
-        "resources": [[250, 250, 0, 0], [0, 0, 2, 0]]
+        "rewards": "4 Screws and a Skilled Crew Member",
+        "resources": [[0, 0, 0, 100], [0, 0, 0, 4]]
     },
     "663": {
         "code": "Fq3",
         "name": "Quarterly Research of New Rigging Types",
         "desc": "Prepare 18000 steel. Scrap 10 Large Caliber Main Guns.",
         "memo": "※Consumes the resources. ",
-        "rewards": "3 Development Materials and either a Medal OR a New Model Gun Mount Improvement Material",
-        "resources": [[0, 600, 0, 0], [0, 0, 3, 0]]
+        "rewards": "2 Development Materials and a Type 1 Land-based Attack Aircraft",
+        "resources": [[250, 250, 0, 0], [0, 0, 2, 0]]
     },
     "675": {
         "code": "Fq4",
         "name": "Quarterly Interceptor",
         "desc": "Have 800 Bauxite. Scrap 6 fighter aircraft and 4 anti-air machine guns.",
         "memo": "※Integrated Consolidation of Operational Equipment ",
-        "rewards": "4 Development Materials and either a Type 1 Fighter Hayabusa Model II OR a Shiden Model 11 OR 4 Screws",
-        "resources": [[200, 0, 0, 0], [0, 0, 4, 0]]
+        "rewards": "3 Development Materials and either a Medal OR a New Model Gun Mount Improvement Material",
+        "resources": [[0, 600, 0, 0], [0, 0, 3, 0]]
     },
     "678": {
         "code": "Fq5",
         "name": "An Update for the Mainstay Ship-based Fighter Aircraft",
         "desc": "Have 4000 Bauxite. Equip a secretary with Type 0 Fighter Model 52s in her first two slots. Scrap 3 Type 96 Fighters and 5 Type 0 Fighter Model 21s.",
         "memo": "※Consumes the resources. ",
-        "rewards": "two Shiden Kai 2 and either 8 Development Materials OR a New Model Aerial Armament Material",
-        "resources": [[0, 100, 0, 0], [0, 0, 0, 0]]
+        "rewards": "4 Development Materials and either a Type 1 Fighter Hayabusa Model II OR a Shiden Model 11 OR 4 Screws",
+        "resources": [[200, 0, 0, 0], [0, 0, 4, 0]]
     },
     "680": {
         "code": "Fq6",
         "name": "Quarterly AA Guns",
         "desc": "Have 1500 Bauxite. Scrap 4 AA Machine Guns and 4 Radars.",
         "memo": "※A Consolidated Expansion of Anti-Air Armaments ※Consumes the resources. ",
-        "rewards": "¶First choice: Either two 10cm Twin High-angle Gun Mounts OR two 12cm 30-tube Rocket Launchers ¶Second choice: Either two 8cm High-angle Guns OR 6 Development Materials",
-        "resources": [[0, 200, 0, 0], [0, 0, 0, 0]]
+        "rewards": "two Shiden Kai 2 and either 8 Development Materials OR a New Model Aerial Armament Material",
+        "resources": [[0, 100, 0, 0], [0, 0, 0, 0]]
     },
     "686": {
         "code": "Fq7",
         "name": "Quarterly High-angle Gun Mount",
         "desc": "※Mass Wartime Production of the Type A Dual-Purpose Gun ※Have 30 Development Materials, 900 Steel and a New Model Artillery Armament Materials. Set a Fubuki-class as secretary and equip her with a ★max 12.7cm Twin Gun Mount Model A Kai 2 in her FIRST slot. Scrap four 10cm Twin High-angle Gun Mount and one Type 94 Anti-Aircraft Fire Director. ※Consumes the resources, items and equipment.",
         "memo": "※Make sure the equipment is unlocked! ",
-        "rewards": "a 12.7cm Twin Gun Mount Model A Kai 3 (Wartime Modification) + Anti-Aircraft Fire Director",
+        "rewards": "¶First choice: Either two 10cm Twin High-angle Gun Mounts OR two 12cm 30-tube Rocket Launchers ¶Second choice: Either two 8cm High-angle Guns OR 6 Development Materials",
         "resources": [[0, 200, 0, 0], [0, 0, 0, 0]]
     },
     "688": {
@@ -4500,304 +4515,283 @@
         "name": "Aerial Force Enhancement",
         "desc": "Have 1800 Bauxite and a Skilled Crew Member. Scrap 3 Fighters, 3 Dive Bombers, 3 Torpedo Bombers and 3 Reconnaissance Seaplanes.",
         "memo": "※Consumes the resources. ",
-        "rewards": "either a Type 0 Fighter Model 32 (Skilled) OR a Type 1 Fighter Hayabusa Model II OR a Zuiun (631 Air Group)",
-        "resources": [[100, 100, 0, 0], [0, 0, 0, 0]]
+        "rewards": "a 12.7cm Twin Gun Mount Model A Kai 3 (Wartime Modification) + Anti-Aircraft Fire Director",
+        "resources": [[0, 200, 0, 0], [0, 0, 0, 0]]
     },
     "653": {
         "code": "Fq9",
         "name": "Quarterly Arsenal",
         "desc": "Have 6000 Furniture Coins, three 35.6cm Twin Gun Mounts and three Type 96 Fighters. Scrap six 14cm Single Gun Mounts.",
         "memo": "※The Arsenal in Action! Preparations for the Next Operation! ",
-        "rewards": "¶First choice: Either a Daihatsu Landing Craft OR two Type 0 Fighter Model 21 OR a Type 96 Land-based Attack Aircraft ¶Second choice: Either three Type 94 Depth Charge Projectors OR two 12cm 30-tube Rocket Launchers OR a Type 2 12cm Mortar Kai",
-        "resources": [[0, 0, 600, 600], [0, 0, 0, 0]]
+        "rewards": "either a Type 0 Fighter Model 32 (Skilled) OR a Type 1 Fighter Hayabusa Model II OR a Zuiun (631 Air Group)",
+        "resources": [[100, 100, 0, 0], [0, 0, 0, 0]]
     },
     "657": {
         "code": "Fy1",
         "name": "Annual Arsenal - September",
         "desc": "Have 4000 Steel. Scrap 6 Small Caliber Main Guns, 5 Medium Caliber Main Guns and 4 Torpedoes.",
         "memo": "※This quest resets on the first quest reset of September. ※Supplemental Consolidation for New Model Armament Development ※Consumes the resources. ",
-        "rewards": "10 Development Materials and either 5 Screws OR two New Model Armament Materials",
-        "resources": [[0, 0, 0, 0], [0, 0, 10, 0]]
+        "rewards": "¶First choice: Either a Daihatsu Landing Craft OR two Type 0 Fighter Model 21 OR a Type 96 Land-based Attack Aircraft ¶Second choice: Either three Type 94 Depth Charge Projectors OR two 12cm 30-tube Rocket Launchers OR a Type 2 12cm Mortar Kai",
+        "resources": [[0, 0, 600, 600], [0, 0, 0, 0]]
     },
     "654": {
         "code": "Fy2",
         "name": "Annual Swordfish - October",
         "desc": "Have a Skilled Crew Member, 1500 Ammo and 1500 Bauxite. Set Ark Royal as secretary with a ★max Swordfish in slot 1. Scrap a Swordfish and 2 Fulmars.",
         "memo": "※This quest resets on the first quest reset of October. ※The Formation of an Elite Biplane Squadron ※Consumes the item and resources. ",
-        "rewards": "a Swordfish Mk.II (Skilled)",
-        "resources": [[0, 0, 0, 0], [0, 0, 0, 0]]
+        "rewards": "10 Development Materials and either 5 Screws OR two New Model Armament Materials",
+        "resources": [[0, 0, 0, 0], [0, 0, 10, 0]]
     },
     "655": {
         "code": "Fy3",
         "name": "Annual Arsenal - November",
         "desc": "Have 1500 Steel, Fuel and Bauxite. Scrap 5 Small Cal. Main Guns, 5 Medium Cal. Main Guns, 5 Large Cal. Main Guns, 5 Recon Seaplanes and 5 Torpedo Bombers.",
         "memo": "※Consumes the resources. ※The Arsenal in Full Operation! A Development of New Model Armaments!",
-        "rewards": "¶First choice: Either 10 Development Materials OR a New Model Gun Mount Improvement Material OR a New Model Aerial Armament Material ¶Second choice: Either 5 Screws OR two New Model Armament Materials",
-        "resources": [[0, 880, 0, 0], [0, 0, 0, 0]]
+        "rewards": "a Swordfish Mk.II (Skilled)",
+        "resources": [[0, 0, 0, 0], [0, 0, 0, 0]]
     },
     "681": {
         "code": "Fy4",
         "name": "Annual Arsenal - January",
         "desc": "Have 1600 Bauxite and 20 Development Materials. Scrap 4 Dive Bombers and 4 Torpedo Bombers.",
         "memo": "※Consumes the resources. ※Air Force Modernization and Reorganization Allocation",
-        "rewards": "¶First choice: Either three Type 96 Land-based Attack Aircraft OR a Type 1 Land-based Attack Aircraft Model 22A OR two New Model Aerial Armament Materials ¶Second choice: Either a Skilled Crew Member OR 4 Screws",
-        "resources": [[0, 400, 0, 0], [0, 0, 0, 0]]
+        "rewards": "¶First choice: Either 10 Development Materials OR a New Model Gun Mount Improvement Material OR a New Model Aerial Armament Material ¶Second choice: Either 5 Screws OR two New Model Armament Materials",
+        "resources": [[0, 880, 0, 0], [0, 0, 0, 0]]
     },
     "1103": {
         "code": "Fy5",
         "name": "Annual Sub Torpedo - June",
         "desc": "Have 60 Development Materials, 2 Type 93 Sonars and 2 Type 13 Air Radars Kai. Scrap 3 61cm Triple (Oxygen) Torpedo Mounts.",
         "memo": "※This quest resets on the first quest reset of June. ※Mass Production of Improved Submarine Armaments ",
-        "rewards": "a Late Model Bow Torpedo Mount (6 tubes) and either 5 Development Materials OR two Screws",
-        "resources": [[0, 100, 0, 0], [0, 0, 0, 0]]
+        "rewards": "¶First choice: Either three Type 96 Land-based Attack Aircraft OR a Type 1 Land-based Attack Aircraft Model 22A OR two New Model Aerial Armament Materials ¶Second choice: Either a Skilled Crew Member OR 4 Screws",
+        "resources": [[0, 400, 0, 0], [0, 0, 0, 0]]
     },
     "1104": {
         "code": "Fy6",
         "name": "Annual Submarine Radar - June",
         "desc": "Have 100 Development Materials, 2 Type 93 Sonars and 2 Type 22 Surface Radars. Scrap 3 Type 13 Air Radars Kai.",
         "memo": "※This quest resets on the first quest reset of June. ※Mass Production of Electronic Submarine Armaments ",
-        "rewards": "a Submarine Radar & Waterproof Periscope and either 5 Development Materials OR two Screws",
-        "resources": [[100, 0, 0, 0], [0, 0, 0, 0]]
+        "rewards": "a Late Model Bow Torpedo Mount (6 tubes) and either 5 Development Materials OR two Screws",
+        "resources": [[0, 100, 0, 0], [0, 0, 0, 0]]
     },
     "1105": {
         "code": "Fy7",
         "name": "Annual Construction Battalion - July",
         "desc": "Have 2800 Ammo, 4 Type 97 Torpedo Bombers and 4 Tenzan. Scrap 3 Land-Based Attack Aircraft such as Type 96 and Type 1 Land-Based Attack Aircraft.",
         "memo": "※This quest resets on the first quest reset of July. ※Summer Hangar & Land Base Maintenance ",
-        "rewards": "¶First choice: Either two New Model Aerial Armament Materials OR a New Model Armament Material OR 10 Development Materials ¶Second choice: Either two Skilled Crew Members OR a Construction Corp OR 8 Screws",
-        "resources": [[0, 0, 0, 400], [0, 0, 0, 0]]
+        "rewards": "a Submarine Radar & Waterproof Periscope and either 5 Development Materials OR two Screws",
+        "resources": [[100, 0, 0, 0], [0, 0, 0, 0]]
     },
     "1107": {
         "code": "Fy8",
         "name": "Annual Land Base Strengthening - September",
         "desc": "Have 24000 Steel and 10 Development Materials. Scrap 2 Fighters and 2 Torpedo Bombers.",
         "memo": "※This quest resets on the first quest reset of September. ※[Steel Export] Strengthening the Land Base's Air Power ",
-        "rewards": "¶First choice: Either two Type 96 Land-based Attack Aircraft OR a Type 1 Land-based Attack Aircraft OR a New Model Aerial Armament Material ¶Second choice: Either a New Model Armament Material OR three Screws",
-        "resources": [[0, 0, 0, 3000], [0, 0, 0, 0]]
+        "rewards": "¶First choice: Either two New Model Aerial Armament Materials OR a New Model Armament Material OR 10 Development Materials ¶Second choice: Either two Skilled Crew Members OR a Construction Corp OR 8 Screws",
+        "resources": [[0, 0, 0, 400], [0, 0, 0, 0]]
     },
     "1120": {
         "code": "Fy9",
         "name": "Annual Land Base Fighter - December",
         "desc": "Have three Type 0 Fighter Model 21, three Type 0 Fighter Model 52 and 1800 bauxite. Scrap 4 Fighters, 4 Dive Bombers and 4 Torpedo Bombers.",
         "memo": "※This quest resets on the first quest reset of December. ※Consumes the items and resources. ※[Model Consolidation] Mass Production Plan For New Fighter ",
-        "rewards": "¶First choice: Either 8 Development Materials OR a New Model Aerial Armament Material OR three Screws ¶Second choice: Either three Shiden Model 11 OR two Shiden Model 21 Shiden Kais OR two Prototype Reppuu Late Models",
-        "resources": [[0, 240, 0, 0], [0, 0, 0, 0]]
+        "rewards": "¶First choice: Either two Type 96 Land-based Attack Aircraft OR a Type 1 Land-based Attack Aircraft OR a New Model Aerial Armament Material ¶Second choice: Either a New Model Armament Material OR three Screws",
+        "resources": [[0, 0, 0, 3000], [0, 0, 0, 0]]
     },
     "1123": {
         "code": "Fy10",
         "name": "Annual Reconnaissance Seaplane - January",
         "desc": "Have two New Model Aviation Armament Materials, two Skilled Crew Members, 35 Development Materials and 950 bauxite. Set Tone Kai Ni or Yura Kai Ni as secretary with a ★max Type 0 Reconnaissance Seaplane in her first slot. Scrap two Type 97 Torpedo Bomber (931 Air Group).",
         "memo": "※This quest resets on the first quest reset of January. ※Consumes the items and resources. ※Increasement of Improved 3-seat Reconnaissance Seaplane ",
-        "rewards": "a Type 0 Reconnaissance Seaplane Model 11B",
-        "resources": [[0, 0, 0, 0], [0, 0, 0, 0]]
+        "rewards": "¶First choice: Either 8 Development Materials OR a New Model Aerial Armament Material OR three Screws ¶Second choice: Either three Shiden Model 11 OR two Shiden Model 21 Shiden Kais OR two Prototype Reppuu Late Models",
+        "resources": [[0, 240, 0, 0], [0, 0, 0, 0]]
     },
     "1138": {
         "code": "Fy11",
         "name": "Annual Type 94 AAFD - June",
         "desc": "Set an Akizuki-class as Secretary, then, scrap 4 Type 91 Anti-Aircraft Fire Director, and prepare 16 Development Materials, 4 Instant Construction Materials, 480 steel, 1300 bauxite.",
         "memo": "※This quest resets on the first quest reset of June. ※[Mass Production Of Anti-Aircraft Equipment] Additional Deployment Of Type 94 AAFD  ※Consumes the resources. ",
-        "rewards": "a Type 94 Anti-Aircraft Fire Director and either three Buckets OR two Screws",
+        "rewards": "a Type 0 Reconnaissance Seaplane Model 11B",
         "resources": [[0, 0, 0, 0], [0, 0, 0, 0]]
     },
     "701": {
         "code": "G1",
         "name": "The First Modernization!",
         "desc": "Complete a successful modernization.",
-        "rewards": "a Development Material",
-        "resources": [[0, 0, 50, 50], [0, 0, 1, 0]]
+        "rewards": "a Type 94 Anti-Aircraft Fire Director and either three Buckets OR two Screws",
+        "resources": [[0, 0, 0, 0], [0, 0, 0, 0]]
     },
     "704": {
         "code": "G4",
         "name": "Preparation for Large Ship Construction! (Part 1)",
         "desc": "Complete 4 successful modernizations.",
         "rewards": "a Development Material",
-        "resources": [[0, 0, 400, 400], [0, 0, 1, 0]]
+        "resources": [[0, 0, 50, 50], [0, 0, 1, 0]]
     },
     "705": {
         "code": "G5",
         "name": "Flight Rigging Modernization",
         "desc": "Have 5500 steel and 2500 bauxite. Modernize a CV(B) using 5 CV(L) twice.",
         "memo": "※Consumes the resources.",
-        "rewards": "a New Technology Aircraft Blueprint",
-        "resources": [[0, 0, 0, 0], [0, 0, 0, 0]]
+        "rewards": "a Development Material",
+        "resources": [[0, 0, 400, 400], [0, 0, 1, 0]]
     },
     "718": {
         "code": "G10",
         "name": "Execute Mogami-class Modernizations!",
         "desc": "Have 1100 Steel and 1100 Ammo. Modernize a Mogami-class ship using at least 3 CL(T) twice.",
         "memo": "※Mogami-class ships include Mogami, Mikuma, Suzuya and Kumano ※Consumes the resources. ",
-        "rewards": "a Reinforcement Expansion and either two 8cm High-angle Guns OR two 25mm Single Autocannon Mounts OR 8 Development Materials",
-        "resources": [[0, 0, 0, 600], [0, 0, 0, 0]]
+        "rewards": "a New Technology Aircraft Blueprint",
+        "resources": [[0, 0, 0, 0], [0, 0, 0, 0]]
     },
     "719": {
         "code": "G11",
         "name": "Part 2: Execute Mogami-class Modernizations!",
         "desc": "Have 1200 Steel and 1200 Ammo. Modernize a Mogami-class ship using at least 4 CA(V) twice.",
         "memo": "※Mogami-class ships include Mogami, Mikuma, Suzuya and Kumano ※Consumes the resources. ",
-        "rewards": "a Type 21 Air Radar Kai 2 and either two 20.3cm (No.3) Twin Gun Mounts OR two Zuiun Model 12 OR 5 Screws",
-        "resources": [[600, 0, 0, 0], [0, 0, 0, 0]]
+        "rewards": "a Reinforcement Expansion and either two 8cm High-angle Guns OR two 25mm Single Autocannon Mounts OR 8 Development Materials",
+        "resources": [[0, 0, 0, 600], [0, 0, 0, 0]]
     },
     "702": {
         "code": "Gd1",
         "name": "Daily Modernization",
         "desc": "Complete 2 successful modernizations within the same day.",
         "memo": "※Carry Out Ship Modernizations!",
-        "rewards": "a Bucket",
-        "resources": [[20, 20, 50, 0], [1, 0, 0, 0]]
+        "rewards": "a Type 21 Air Radar Kai 2 and either two 20.3cm (No.3) Twin Gun Mounts OR two Zuiun Model 12 OR 5 Screws",
+        "resources": [[600, 0, 0, 0], [0, 0, 0, 0]]
     },
     "703": {
         "code": "Gw1",
         "name": "Weekly Modernization",
         "desc": "Complete 15 successful modernizations within the same week.",
         "memo": "※Proceed With Modernizations to Prepare for War!",
-        "rewards": "2 Development Materials and a Flamethrower",
-        "resources": [[200, 200, 300, 100], [0, 1, 2, 0]]
+        "rewards": "a Bucket",
+        "resources": [[20, 20, 50, 0], [1, 0, 0, 0]]
     },
     "714": {
         "code": "Gy1",
         "name": "Annual Mod. - November",
         "desc": "Have 600 Steel and 300 Bauxite. Modernize a DD using at least 3 DD twice.",
         "memo": "※Execute Destroyer Modernizations! ※Consumes the resources.",
-        "rewards": "¶First choice: Either a Bucket OR two Development Materials ¶Second choice: Either two Combat Rations OR an Irako",
-        "resources": [[300, 0, 0, 0], [0, 0, 0, 0]]
+        "rewards": "2 Development Materials and a Flamethrower",
+        "resources": [[200, 200, 300, 100], [0, 1, 2, 0]]
     },
     "715": {
         "code": "Gy2",
         "name": "Annual Mod. 2 - November",
         "desc": "Have 900 Steel and 500 Bauxite. Modernize a DD using at least 3 CL twice.",
         "memo": "※Part 2: Execute Destroyer Modernizations! ※Consumes the resources.",
-        "rewards": "¶First choice: Either two Buckets OR three Development Materials ¶Second choice: Either two 25mm Single Autocannon Mounts OR two Screws",
-        "resources": [[0, 300, 0, 0], [0, 0, 0, 0]]
+        "rewards": "¶First choice: Either a Bucket OR two Development Materials ¶Second choice: Either two Combat Rations OR an Irako",
+        "resources": [[300, 0, 0, 0], [0, 0, 0, 0]]
     },
     "716": {
         "code": "Gy3",
         "name": "Annual CL Mod. - February",
         "desc": "Have 800 Steel and 400 Bauxite. Modernize a CL(T) using at least 3 CL(T) twice.",
         "memo": "※This quest resets on the first quest reset of February. ※Execute Light Cruiser Modernizations! ※Consumes the resources. ",
-        "rewards": "¶First choice: Either two Buckets OR three Development Materials ¶Second choice: Either two 25mm Single Autocannon Mounts OR an Irako",
-        "resources": [[500, 0, 0, 0], [0, 0, 0, 0]]
+        "rewards": "¶First choice: Either two Buckets OR three Development Materials ¶Second choice: Either two 25mm Single Autocannon Mounts OR two Screws",
+        "resources": [[0, 300, 0, 0], [0, 0, 0, 0]]
     },
     "717": {
         "code": "Gy4",
         "name": "Annual CL Mod. 2 - February",
         "desc": "Have 900 Steel and 900 Ammo. Modernize a CL(T) using at least 3 CA(V) twice.",
         "memo": "※This quest resets on the first quest reset of February. ※Part 2: Execute Light Cruiser Modernizations! ※Consumes the resources. ",
-        "rewards": "¶First choice: Either 4 Development Materials OR a 15.2cm Twin Gun Mount ¶Second choice: Either two Type 22 Surface Radars OR two Screws",
-        "resources": [[0, 0, 0, 500], [0, 0, 0, 0]]
+        "rewards": "¶First choice: Either two Buckets OR three Development Materials ¶Second choice: Either two 25mm Single Autocannon Mounts OR an Irako",
+        "resources": [[500, 0, 0, 0], [0, 0, 0, 0]]
     },
     "640": {
         "code": "SF1",
         "name": "Early Summer Cleanup",
         "desc": "Scrap 5 pieces of equipment.",
-        "rewards": "a Combat Ration and a Furniture: Cool-looking Fishbowl",
-        "resources": [[0, 0, 200, 200], [0, 0, 0, 0]]
+        "rewards": "¶First choice: Either 4 Development Materials OR a 15.2cm Twin Gun Mount ¶Second choice: Either two Type 22 Surface Radars OR two Screws",
+        "resources": [[0, 0, 0, 500], [0, 0, 0, 0]]
     },
     "134": {
         "code": "WA01",
         "name": "Preparation for the Ceremony! (Part 3)",
         "desc": "Collect your feelings and form a fleet with a Lv.90~99 flagship!",
-        "rewards": "a Furniture Box (Large)",
-        "resources": [[88, 88, 88, 88], [0, 0, 0, 0]]
+        "rewards": "a Combat Ration and a Furniture: Cool-looking Fishbowl",
+        "resources": [[0, 0, 200, 200], [0, 0, 0, 0]]
     },
     "135": {
         "code": "WA02",
         "name": "A New Voyage!",
         "desc": "Form a fleet with your newlywed Lv.100+ ship as flagship and 5 additional ships!",
-        "rewards": "a Repair Team",
-        "resources": [[200, 200, 200, 200], [0, 0, 0, 0]]
+        "rewards": "a Furniture Box (Large)",
+        "resources": [[88, 88, 88, 88], [0, 0, 0, 0]]
     },
     "245": {
         "code": "WB01",
         "name": "Preparation for the Ceremony! (Finale)",
         "desc": "Sortie a Lv.90-99 flagship to [W2-3]. S-Rank the boss node.",
-        "rewards": "a Marriage Ring and Document",
-        "resources": [[0, 0, 0, 0], [0, 0, 0, 0]]
+        "rewards": "a Repair Team",
+        "resources": [[200, 200, 200, 200], [0, 0, 0, 0]]
     },
     "246": {
         "code": "WB02",
         "name": "A Couple's First Mission!",
         "desc": "Sortie a Lv.100+ flagship to [W4-3]. S-Rank the boss node.",
-        "rewards": "a Furniture: Thin Futon",
-        "resources": [[300, 300, 300, 300], [0, 0, 0, 0]]
+        "rewards": "a Marriage Ring and Document",
+        "resources": [[0, 0, 0, 0], [0, 0, 0, 0]]
     },
     "306": {
         "code": "WC01",
         "name": "Preparation for the Ceremony (Part 2)",
         "desc": "Show your love by securing 2 victories in Exercises.",
-        "rewards": "a Development Material",
-        "resources": [[0, 0, 88, 88], [0, 0, 1, 0]]
+        "rewards": "a Furniture: Thin Futon",
+        "resources": [[300, 300, 300, 300], [0, 0, 0, 0]]
     },
     "611": {
         "code": "WF01",
         "name": "Preparation for the Ceremony! (Part 1)",
         "desc": "Scrap 2 pieces of equipment to show your love!",
         "rewards": "a Development Material",
-        "resources": [[88, 88, 0, 0], [0, 0, 1, 0]]
+        "resources": [[0, 0, 88, 88], [0, 0, 1, 0]]
     },
     "915": {
         "code": "L2212B1",
         "name": "Time-Limited Mission: Fly! Seaplanes of the World!",
         "desc": "Sortie an AV as flagship, 2 DD/DE and up to 3 additional ships to [W1-4], [W2-3] and [W2-4]. S-Rank each boss node.",
+        "rewards": "a Development Material",
+        "resources": [[88, 88, 0, 0], [0, 0, 1, 0]]
+    },
+    "1024": {
+        "code": "L2612B5",
+        "name": "[End-of-Year] Deep-cleaning Squad, Maritime Combat Patrol!",
+        "desc": "Sortie Akebono as flagship, 2 DD and up to 3 additional ships, OR Tsushima as flagship, a DE and up to 4 additional ships to to [W1-3], [W1-5], [W2-1] and [W3-1]. S-Rank each boss node.",
         "rewards": "¶First choice: Either two SOC Seagulls OR two Ro.43 Reconnaissance Seaplanes OR two Laté 298BS ¶Second choice: Either two S9 Ospreys OR two Swordfish (Seaplane Model) OR a Medal",
         "resources": [[200, 200, 200, 200], [0, 0, 0, 0]]
     },
-    "866": {
-        "code": "L2611B1",
-        "name": "[Saury] CarDiv 2, Heading Out!",
-        "desc": "Have 8 Saury in your inventory.",
-        "rewards": "¶First choice: Either a Reinforcement Expansion OR a DE Shounan OR three Combat Rations ¶Second choice: Either two Mamiyas OR an AR Akashi OR 4 Arsenal Resources",
-        "resources": [[880, 0, 880, 0], [0, 0, 0, 0]]
+    "361": {
+        "code": "L2612C1",
+        "name": "[End-of-Year] Maritime Escort Force, Special Exercises!",
+        "desc": "Set the secretary with 2 Emergency Repair Personnel in her first and second slot, then secure 4 A-Rank+ victories in Exercises within the same day using a CVL/Akitsu Maru/Yamashio Maru/Kumano Maru/Shimane Maru, 4 DD and up to 1 additional ship, OR 2 DE and up to 4 additional ships.",
+        "rewards": "¶First choice: Either three Combat Rations OR three Screws OR a New Model Armament Material ¶Second choice: Either 4 Type 13 Air Radars OR a Skilled Lookouts ★6 OR two Medals",
+        "resources": [[500, 550, 550, 500], [0, 0, 0, 0]]
     },
-    "867": {
-        "code": "L2611B2",
-        "name": "[Saury] With a Haul This Size, Tamon-Maru Is Sure to Scold Me!",
-        "desc": "Have 16 Saury in your inventory.",
-        "rewards": "¶First choice: Either an Action Report OR a DD Vautour OR 4 Latest Overseas Warship Technologys ¶Second choice: Either two Skilled Lookouts ★5 OR 4 New Model Aerial Armament Materials OR a Remodel Blueprint",
-        "resources": [[0, 1440, 0, 1440], [0, 0, 0, 0]]
-    },
-    "868": {
-        "code": "L2611B3",
-        "name": "[Saury] No Matter How Tough the Odds, I’ll Make Sure We Bring In a Massive Catch!",
-        "desc": "Have 27 Saury in your inventory.",
-        "rewards": "¶First choice: Either 5 Hangar Expansions OR two Remodel Blueprints OR a Prototype Flight Deck Catapult ¶Second choice: Either a Furniture: Type 25 Big Catch Banner OR a Furniture: Type 26 Big Catch Banner",
-        "resources": [[0, 0, 2550, 2550], [0, 0, 0, 0]]
-    },
-    "381": {
-        "code": "L2611C1",
-        "name": "Weekly [Time-limited] Akizuki-class Exercise Mission 2026",
-        "desc": "Secure 3 A-Rank+ victories in Exercises within the same day using any 3 of Akizuki-class, Akigumo, Akishimo and Akitsushima, and up to 3 additional ships.",
-        "rewards": "¶First choice: Either 4 Development Materials OR two 25mm Single Autocannon Mounts OR an Arsenal Resource ¶Second choice: Either 4 Buckets OR two Screws OR +2 Equipment Slots",
-        "resources": [[100, 200, 100, 200], [0, 0, 0, 0]]
-    },
-    "386": {
-        "code": "L2611C2",
-        "name": "Weekly [Time-limited] Saury Festival Preparation Excercises!",
-        "desc": "Secure 3 S-Rank victories in Exercises within the same day using any 4 of Shimane Maru, Kumano Maru, Yamashio Maru, Béarn, Sagiri, Amagiri, Murasame, Yuudachi Kai Ni, Shikinami, Ooshio and Akebono, one as flagship, and up to 2 additional ships.",
-        "memo": "※Optional ships Kaiboukan No.4, Ranger and Heywood L. Edwards were changed to Shimane Maru, Béarn, Sagiri, Yuudachi Kai Ni and Shikinami.",
-        "rewards": "¶First choice: Either 4 Development Materials OR a Type 3 Active Sonar OR a Searchlight ¶Second choice: Either a Skilled Lookouts OR an Equipment Slots OR a Medal",
-        "resources": [[0, 280, 280, 280], [0, 0, 0, 0]]
-    },
-    "369": {
-        "code": "L2611C3",
-        "name": "Weekly [Saury] Salt-grilled Saury Exercises!",
-        "desc": "Secure 4 A-Rank+ victories in Exercises within the same day using any 4 of Oboro, Akebono, Sazanami, Ushio, Yuudachi Kai Ni, Shigure Kai Ni+, Akizuki, Hatsuzuki, Shikinami, Isokaze, Shouhou, Ootomari, Heian Maru, Béarn, Vautour and Mogador, and up to 2 additional ships.",
-        "rewards": "¶First choice: Either 8 Flamethrowers OR 6 Buckets OR a Mamiya ¶Second choice: Either a Medal OR two Combat Rations OR a Hangar Expansion",
-        "resources": [[680, 680, 0, 680], [0, 0, 0, 0]]
-    },
-    "1110": {
-        "code": "L2611F1",
-        "name": "[Saury] Prepare a Delicious Meal Using Fresh Saury!",
-        "desc": "Have 8 Saury, 8 Flamethrowers and 32 Development Materials. Set Nankai or married Naganami as secretary with a \\u26054+ Combat Ration in her first slot. Scrap 4 Skilled Lookouts.",
+    "1121": {
+        "code": "L2612F1",
+        "name": "[End-of-Year] Naval District General Cleaning! Happy New Year!",
+        "desc": "Have 8 Type 96 Fighters, 6 Type 94 Depth Charge Projectors and 2026 Fuel. Scrap 12 Small Caliber Main Guns, 12 Medium Caliber Main Guns and 12 Reconnaissance Seaplanes.",
         "memo": "※Consumes the items and resources.",
-        "rewards": "¶First choice: Either a Combat Ration (Special Onigiri) ★3 OR 30 Flamethrowers ¶Second choice: Either three New Model Armament Materials OR 48 Flamethrowers OR a Skilled Lookouts ★9",
-        "resources": [[0, 0, 400, 400], [0, 0, 0, 0]]
+        "rewards": "two Repair Godnesses, ¶First choice: Either 4 Combat Rations OR 4 Screws OR 5 Type 94 Depth Charge Projectors ¶Second choice: Either a Type 2 Depth Charge ★4 OR 6 Type 3 Depth Charge Projectors OR 3300 Steels",
+        "resources": [[700, 300, 300, 300], [0, 0, 0, 0]]
     },
-    "1144": {
-        "code": "L2611F2",
-        "name": "[Saury] Special Extra Mission, Exclusive to Shinden Interceptor Owners!",
-        "desc": "Have a ★8+ Prototype Shinden (Land-based Fighter), 20 Saury, 2 Shiden Kai 2, 2 New Model Aviation Armament Materials, 60 Development Materials and 2 Arsenal Resources. Set Hiryuu Kai Ni+ as secretary. Scrap 4 Type 0 Fighter Model 52.",
+    "1146": {
+        "code": "L2612F2",
+        "name": "[End-of-Year] Extended Cleaning & Special Resource Export I",
+        "desc": "Have 6 Type 3 Depth Charge Projectors, 26 Furniture Box (Medium) and 2026 Steel. Scrap 9 Dive Bombers, 9 Torpedo Bombers and 18 Torpedoes.",
         "memo": "※Consumes the items and resources.",
-        "rewards": "a Shinden Kai 2 (Carrier-based Fighter Model Kai 2) and either 8800 Bauxites OR a Ne Type Engine OR 88 Flamethrowers",
-        "resources": [[0, 0, 0, 1000], [0, 0, 0, 0]]
+        "rewards": "¶First choice: Either three Repair Teams OR two Medals OR 6 Type 22 Surface Radars ¶Second choice: Either 30 Furniture Box (Medium) OR three Arsenal Resources OR 8 Screws",
+        "resources": [[0, 1000, 1000, 1000], [0, 0, 0, 0]]
+    },
+    "1147": {
+        "code": "L2612F3",
+        "name": "[End-of-Year] Extended Cleaning & Special Resource Export II",
+        "desc": "Have 6 Type 13 Air Radars, 6 Type 22 Surface Radars and 2026 Ammo. Scrap 8 Large Caliber Main Guns, 16 Medium Caliber Main Guns and 20 Seaplanes.",
+        "memo": "※Consumes the items and resources.",
+        "rewards": "¶First choice: Either 4800 Steels OR 4800 Fuels OR 27 Flamethrowers ¶Second choice: Either two Hangar Expansions OR three Skilled Crew Members OR three Medals",
+        "resources": [[0, 0, 0, 0], [0, 0, 0, 0]]
     }
 }
