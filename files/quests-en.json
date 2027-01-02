@@ -4793,5 +4793,48 @@
         "memo": "※Consumes the items and resources.",
         "rewards": "¶First choice: Either 5500 Ammos OR 2027 Bauxites OR an Equipment Slots ¶Second choice: Either +4 Equipment Slots OR a FuMO25 Radar OR 70 Flamethrowers",
         "resources": [[0, 0, 0, 0], [0, 0, 0, 0]]
+    },
+    "801": {
+        "code": "L2701B1",
+        "name": "[New Year] Happy New Year and an Abundant Harvest! In 2027, Weigh Anchor!",
+        "desc": "Sortie Fubuki Kai San+/Shimakaze/Noshiro as flagship and either 3 DD and up to 2 additional ships OR 2 DE and up to 3 additional ships to [W1-2], [W1-3] and [W1-5]. A-Rank+ each boss node twice.",
+        "rewards": "¶First choice: Either 12 Development Materials OR a Mamiya OR a Medal ¶Second choice: Either a Furniture Fairy OR two Arsenal Resources OR an Equipment Slots",
+        "resources": [[0, 2027, 0, 0], [0, 0, 0, 0]]
+    },
+    "802": {
+        "code": "L2701B2",
+        "name": "[New Year] Happy New Year! In Reiwa 9th Year, Elite Cruiser Squadron, Commence Sortie!",
+        "desc": "Sortie 3 CL(T)/CT/CA(V), one as flagship, 2 DD and up to 1 additional ship to [W1-4], [W2-1], [W2-2] and [W2-3]. S-Rank each boss node.",
+        "rewards": "¶First choice: Either an Action Report OR 50 Development Materials OR two Medals ¶Second choice: Either 10 12.7cm Twin High-angle Gun Mounts OR 4 New Model Gun Mount Improvement Materials OR two New Model Armament Materials",
+        "resources": [[0, 0, 2027, 0], [0, 0, 0, 0]]
+    },
+    "803": {
+        "code": "L2701B3",
+        "name": "[New Year] Happy New Year 2027! Carrier Task Force, Patrol the Northern Waters for the New Year!",
+        "desc": "Sortie a fast fleet containing a CVL as flagship, a CL(T)/CT/CA(V), 2 DD and up to 2 additional ships to [W3-1], [W3-3], [W3-4] and [W3-5]. S-Rank each boss node.",
+        "rewards": "¶First choice: Either two Hangar Expansions OR 50 Flamethrowers OR three Medals ¶Second choice: Either 4 Skilled Crew Members OR two Skilled Deck Personnels OR a New Technology Aircraft Blueprint",
+        "resources": [[2027, 0, 0, 2027], [0, 0, 0, 0]]
+    },
+    "804": {
+        "code": "L2701B4",
+        "name": "[New Year] Aviation Battleships, Sortie into the New Year Skies!",
+        "desc": "Sortie a BBV as flagship, a BBV/CVL as second ship and up to 4 additional ships to [W2-5], [W4-5], [W5-4], [W7-2-M] and [W7-4]. S-Rank each boss node.",
+        "rewards": "a Furniture: An Auspicious New Year! 4th Carrier Division Hanging Scroll and either 4 Hangar Expansions OR a Prototype Flight Deck Catapult OR 4 Medals",
+        "resources": [[2027, 2027, 2027, 2027], [0, 0, 0, 0]]
+    },
+    "378": {
+        "code": "L2701C1",
+        "name": "Weekly [New Year] 6th Fleet Special Exercises 2027",
+        "desc": "Secure 5 A-Rank+ victories in Exercises within the same day using an AS as flagship, an SS(V), an AS/SS(V) and up to 3 additional ships.",
+        "rewards": "¶First choice: Either 6 Buckets OR 10 Development Materials OR two Submarine Supply Materials ¶Second choice: Either three Screws OR two Submarine Radar & Waterproof Periscopes OR a Late Model Bow Torpedo Mount (6 tubes)",
+        "resources": [[270, 270, 270, 270], [0, 0, 0, 0]]
+    },
+    "1174": {
+        "code": "L2701F1",
+        "name": "[New Year] Special New Year Remodeling of Legacy Armaments",
+        "desc": "Have an Arsenal Resource, a New Model Artillery Armament Materials and 8 Development Materials. Set Fubuki Kai San Go (Type 6) or Shimakaze as secretary and Uranami as second ship with a \\u2605max 12.7cm Twin Gun Mount Model A Kai 2 in her first slot. Scrap 12 12.7cm Twin High-angle Gun Mounts.",
+        "memo": "※Consumes the items and resources.",
+        "rewards": "a 12.7cm Twin Gun Mount Model A Kai 3 (Wartime Modification) + Anti-Aircraft Fire Director and an Equipment Slots",
+        "resources": [[270, 0, 270, 0], [0, 0, 0, 0]]
     }
 }
